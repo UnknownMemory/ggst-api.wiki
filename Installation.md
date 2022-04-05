@@ -1,4 +1,3 @@
-# Installation
 The easiest way to install the package is using pip:
 ```console
 pip install ggst-api
