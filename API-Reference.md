@@ -33,7 +33,7 @@ _Return the R-Code (Characters level, Badges...) of a player._
 
 ***
 
-> **get_totals_stats**(playerID, character='All', platform='pc')
+> **get_matches_stats**(playerID, character='All', platform='pc')
 
 _Return the matches stats (Total matches, wins, perfect rounds...) of a character._
 
