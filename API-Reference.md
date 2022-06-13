@@ -12,13 +12,13 @@
 
 ***
 
-> **login**(steamID, steamIDHex, platform='pc')
+> **login**(accountID, accountIDHex, platform='pc')
 
-_Return a token and the informations about the player. (You don't have to log in to use the other methods)._
+_Return a token and the informations about the player. (Login isn't required to use other functions if you know your Strive ID)._
 
 **Parameters**
-* **steamID** (str) Steam ID in decimal.
-* **steamIDHex** (str) Steam ID in hexadecimal.
+* **accountID** (str) Steam ID or PSN ID ([PSNAWP](https://github.com/isFakeAccount/psnawp) can be used to retrieve your ID) in decimal.
+* **accountIDHex** (str) Steam ID or PSN ID in hexadecimal.
 * **platform** (str) The platform of the player. The platform should be either `'pc'` or `'playstation'`. The default is `'pc'`.
 
 ***
