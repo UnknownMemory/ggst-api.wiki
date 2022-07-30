@@ -2,7 +2,7 @@
 
 > **GGST.login**(account_id, account_id_hex, platform)
 
-_Return a token and the informations about the player. (Login isn't required to use other functions if you know your Strive ID)._
+_Return a token and the informations about the player. (Login isn't required if you know your Strive ID)._
 
 **Parameters**
 * **account_id** (str) Steam ID or PSN ID ([PSNAWP](https://github.com/isFakeAccount/psnawp) can be used to retrieve your ID) in decimal.
