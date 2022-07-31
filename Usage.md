@@ -2,7 +2,7 @@
 import GGST
 
 
-player, platform, token = GGST.login("my_account_id", "my_account_id_hex", "pc")
+player, platform, token = GGST.login("my_account_id", "my_account_id_hex", "my_platform")
 api = GGST.API(player, platform, token)
 
 rcode = api.get_rcode()
@@ -13,7 +13,7 @@ If you know your Player ID you can use the api just like so:
 import GGST
 
 
-api = GGST.API("player_id", platform)
+api = GGST.API("player_id", "my_platform")
 
 rcode = api.get_rcode()
 print(rcode)
