@@ -41,7 +41,7 @@ _Return the skills stats (Total attack, defense, technique...) of a character._
 
 ***
 
-> **get_chara_level_ranking**(page=0)
+> ~~**get_chara_level_ranking**(page=0)~~ Doesn't work at the moment
 
 _Return the characters level ranking._
 
@@ -50,7 +50,7 @@ _Return the characters level ranking._
 
 ***
 
-> **get_vip_ranking**(page=0)
+> ~~**get_vip_ranking**(page=0)~~ Doesn't work at the moment
 
 _Return the vip ranking._
 
@@ -59,7 +59,7 @@ _Return the vip ranking._
 
 ***
 
-> **get_total_wins_ranking**(page=0)
+> ~~**get_total_wins_ranking**(page=0)~~ Doesn't work at the moment
 
 _Return the total wins ranking._
 
@@ -68,7 +68,7 @@ _Return the total wins ranking._
 
 ***
 
-> **get_survival_ranking**(page=0)
+> ~~**get_survival_ranking**(page=0)~~ Doesn't work at the moment
 
 _Return the survival ranking._
 
@@ -77,7 +77,7 @@ _Return the survival ranking._
 
 ***
 
-> **get_monthly_wins_ranking**(page=0)
+> ~~**get_monthly_wins_ranking**(page=0)~~ Doesn't work at the moment
 
 _Return the monthly wins ranking._
 
