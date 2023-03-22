@@ -1,25 +1,19 @@
-# Auth
-
-> **GGST.login**(account_id, account_id_hex, platform)
-
-_Return a token and the informations about the player. (Login isn't required if you know your Strive ID)._
-
-**Parameters**
-* **account_id** (str) Steam ID or PSN ID ([PSNAWP](https://github.com/isFakeAccount/psnawp) can be used to retrieve your ID) in decimal.
-* **account_id_hex** (str) Steam ID or PSN ID in hexadecimal.
-* **platform** (str) The platform of the player. The platform should be either `'pc'` or `'playstation'`.
-
-***
-
 # API
 
 > class **GGST.API**
 
 **Attributes**
 
-* **player_id** (str)
-* **platform** (str)
-* **token** (str)
+
+***
+
+> **login**(user, password, auth=None, padding=0)
+
+_Return a token and the informations about the player._
+
+**Parameters**
+* **user** (str) Steam username.
+* **password** (str) Steam password.
 
 ***
 
@@ -113,3 +107,5 @@ _Return the monthly wins ranking._
 * `'Happy-Chaos'`
 * `'Baiken'`
 * `'Testament'`
+* `'Bridget'`
+* `'Sin'`
