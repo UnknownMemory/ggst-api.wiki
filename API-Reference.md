@@ -2,9 +2,6 @@
 
 > class **GGST.API**
 
-**Attributes**
-
-
 ***
 
 > **login**(user, password, auth=None, padding=0)
